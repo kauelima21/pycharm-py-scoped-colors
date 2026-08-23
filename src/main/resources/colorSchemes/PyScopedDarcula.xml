@@ -1,0 +1,30 @@
+<list>
+    <option name="PY_SCOPED.INSTANCE_FIELD">
+        <value>
+            <option name="FOREGROUND" value="98C379"/>
+        </value>
+    </option>
+    <option name="PY_SCOPED.STATIC_FIELD">
+        <value>
+            <option name="FOREGROUND" value="BBBBBB"/>
+            <option name="FONT_TYPE" value="2"/>
+        </value>
+    </option>
+    <option name="PY_SCOPED.CONSTANT">
+        <value>
+            <option name="FOREGROUND" value="EFC090"/>
+            <option name="FONT_TYPE" value="3"/>
+        </value>
+    </option>
+    <option name="PY_SCOPED.GLOBAL_VARIABLE">
+        <value>
+            <option name="FOREGROUND" value="C8A27A"/>
+        </value>
+    </option>
+    <option name="PY_SCOPED.BUILTIN_CLASS">
+        <value>
+            <option name="FOREGROUND" value="6897BB"/>
+            <option name="FONT_TYPE" value="1"/>
+        </value>
+    </option>
+</list>
